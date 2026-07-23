@@ -34,18 +34,6 @@ Google Search, and live web scraping.
 
 ---
 
-## 🎬 Demo
-
-📺 **Video walkthrough:** _coming soon — link will be added here_
-
-<!-- Replace the line above with: [![Watch the demo](docs/assets/screenshot-cli.png)](YOUR_YOUTUBE_LINK) -->
-
-| Crew running in the terminal | Resulting tweet |
-| :--------------------------: | :-------------: |
-| _add `docs/assets/screenshot-cli.png`_ | _add `docs/assets/screenshot-tweet.png`_ |
-
----
-
 ## 🏗️ Architecture
 
 <div align="center">
@@ -126,8 +114,8 @@ action → 2–3 hashtags**.
 
 ```bash
 # 1. Clone
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/iyed122/automated-twitter-content.git
+cd automated-twitter-content
 
 # 2. Create & activate a virtual environment
 python -m venv venv
